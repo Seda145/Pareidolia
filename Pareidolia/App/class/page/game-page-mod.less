@@ -1,0 +1,33 @@
+@import '../var.less';
+
+
+
+.game-page-mod {
+    user-select: none;
+    display: flex;
+    flex: 1;
+    // Not using max-width-wrap here but need to set some overall (and viewport) bounds.
+    // TODO sync viewport rendering bounds with js?
+    // TODO scaling resolution? 
+    // TODO reset and disable window zoom?
+    width: 100%;
+    max-width: 1920px;
+    max-height: 1080px;
+    margin: 0 auto;
+}
+
+body.injected-page-GamePageMod {
+    // Don't want to scroll the game page itself.
+    overflow: hidden !important;
+}
+
+@media screen and (max-width: @screen-width-mobile) {
+    body.injected-page-GamePageMod {
+        .page-injector-mod {
+            // minimal height of 100vh so that scrolling past the header banner is always possible.
+            // This is required for the mobile navigation menu to pop up on the right position and for it to use the entire height properly (among with the bottom header.).
+            // I don't use the top header (header banner) on this page, so I actually disable it here (removes unnessecary scroll space). 
+            min-height: auto !important;
+        }
+    }
+}

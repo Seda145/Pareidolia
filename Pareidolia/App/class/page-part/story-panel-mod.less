@@ -1,0 +1,44 @@
+@import '../var.less';
+@import 'story-panel-mod-var.less';
+
+
+
+.story-panel-mod {
+    user-select: none;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+    box-shadow: 0px 0px 7px @color-1-dark;
+    background-color: @color-1-darkest;
+    contain: strict;
+    // width: @story-text-block-row-compact-width;
+    flex: 1;
+    z-index: @story-panel-z;
+    height: @story-panel-height;
+
+    .story-panel-title {
+        text-align: center;
+        margin-bottom: @padding-column * 5;
+        padding-bottom: @padding-column;
+        border-bottom: medium solid @color-1-dark;
+
+        &.disabled {
+            display: none;
+        }
+    }
+    
+    .story-text-block-wrap {
+        display: flex;
+        // margin-bottom: @story-text-block-wrap-margin-bottom-default;
+        flex-direction: column;
+        gap: @padding-column * 4;
+    }
+}
+
+@media screen and (max-height: @screen-width-m) {
+    .story-panel-mod {
+        .story-text-block-wrap {
+            margin-bottom: @story-text-block-wrap-margin-bottom-small;
+        }
+    }
+}

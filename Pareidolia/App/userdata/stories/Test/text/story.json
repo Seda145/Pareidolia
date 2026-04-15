@@ -1,0 +1,37 @@
+{
+  "about": {
+    "author": "Roy Wierer",
+    "genre": "Test",
+    "age": "All",
+    "version": "1.00",
+    "copyright": "Roy Wierer",
+    "language": "English",
+    "description": "This is a test description.",
+    "storyCoverImage": "story_cover_image.jpg",
+    "readingLayout": "Row (compact)",
+    "showEmptyTextColumn": true,
+    "hideTitleWhileReading": false
+  },
+  "story": {
+    "0": {
+      "text": "This is a test",
+      "next": [
+        "1"
+      ]
+    },
+    "1": {
+      "text": "This continues the test.",
+      "next": [
+        "2",
+        "3"
+      ]
+    },
+    "2": {
+      "text": "Test option A end"
+    },
+    "3": {
+      "text": "Test option B end"
+    }
+  },
+  "infoPanels": {}
+}

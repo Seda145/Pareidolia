@@ -1,0 +1,91 @@
+@import '../var.less';
+@import 'header/header-mod-var.less';
+@import 'story-panel-mod-var.less';
+
+
+
+.story-text-block-mod {
+    scroll-margin-top: @header-bottom-height + @padding-column * 2;
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 1s ease-in 0s;
+
+    .info-section {
+        h6 {
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+
+        h6:not(:empty) {
+            background-color: @color-3;
+            box-shadow: 2px 1px 3px @color-1 inset;
+            margin-bottom: @padding-column * 2;
+            margin-top: 0px;
+            padding: @padding-two-third @padding-column;
+            border-radius: @border-radius-small;
+        }
+    }
+
+    .content-section {
+        display: flex;
+        flex-direction: row;
+        gap: @padding-column * 3;
+
+        .text-section,
+        .image-section {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        
+        .text-section {
+            padding-left: @padding-column;
+            padding-right: @padding-column;
+
+            p {
+                margin-top: 0px;
+                margin-bottom: 0px;
+                white-space: break-spaces;
+            }
+        }
+
+        .image-section {
+            .image-wrap {
+                text-align: center;
+                width: 100%;
+                // This margin pushes down the image to the bottom of the text displayed on the left column.
+                // This might be less distracting / less of a spoiler to the text if not read yet.
+                margin-top: auto;
+
+                img {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    &.story-text-block-fade-in {
+        opacity: 1;
+    }
+
+    &.story-text-block-fade-in:not(:last-child) {
+        .info-section,
+        .text-section {
+            // Reducing opacity a bit of previous text. Easier to look at.
+            opacity: 0.75;
+        }
+    }
+
+    &.appear-row-compact {
+        width: @story-text-block-row-compact-width;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        
+        .content-section {
+            flex-direction: column;
+        }
+    }
+}

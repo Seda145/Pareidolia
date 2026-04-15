@@ -1,0 +1,322 @@
+/* Color Branding */
+/* Media rules */
+/* Z-Index */
+.header-mod {
+  display: flex;
+  flex-direction: column;
+}
+.header-mod .header-top {
+  display: flex;
+  background-color: #4b0019;
+}
+.header-mod .header-top .header-top-wrap {
+  padding: 15px;
+}
+.header-mod .header-top .header-top-wrap .banner-logo {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  height: 50px;
+  width: 240px;
+}
+.header-mod .header-bottom {
+  filter: drop-shadow(0px 0px 2px #120006);
+  background-image: linear-gradient(#120006 0% calc(100% - 2px), #4b0019 calc(100% - 2px));
+}
+.header-mod .header-bottom .header-bottom-wrap {
+  display: flex;
+  height: 60px;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-bottom-logo {
+  display: flex;
+  margin-top: 5px;
+  margin-bottom: 7px;
+  width: 216px;
+  height: 48px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center left;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-bottom-logo:hover {
+  text-decoration: none;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: end;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner {
+  flex-direction: row;
+  align-items: center;
+  display: flex;
+  gap: 5px;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .fake-mobile-menu-icon {
+  display: flex;
+  opacity: 1;
+  transition: opacity 0.4s ease-in;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod {
+  user-select: none;
+  cursor: pointer;
+  padding-left: 15px;
+  padding-right: 15px;
+  height: 60px;
+  align-content: center;
+  border-bottom: 2px solid rgba(0, 0, 0, 0);
+  transition: border-bottom 0.1s ease-in, background-color 0.1s ease-in, opacity 0.4s ease-in 0.1s;
+  visibility: collapse;
+  opacity: 0;
+  border-radius: 2px;
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod:hover,
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod.active {
+  text-decoration: none;
+  border-bottom: 2px solid #ebe2e5;
+  background-color: rgba(235, 226, 229, 0.25);
+}
+.header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod:hover.active {
+  cursor: default;
+}
+.header-mod .header-bottom .header-bottom-wrap.max-width-wrap {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.header-mod .navigation-overlay {
+  visibility: collapse;
+  background-color: rgba(0, 0, 0, 0);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease-in, visibility 0s linear 0.4s;
+}
+.header-mod .navigation-overlay .navigation-overlay-icon {
+  opacity: 0;
+  transform: rotateZ(-90deg);
+  position: absolute;
+  right: 185px;
+  transition: opacity 0.15s;
+}
+.header-mod .navigation-overlay .navigation-overlay-icon .content-separator {
+  margin-bottom: 0;
+  background-color: #120006;
+  transition: background-color 0.1s ease-in 0.15s;
+}
+.header-mod .navigation-overlay .navigation-overlay-icon .content-separator .separator-icon {
+  background-color: #120006;
+  transition: background-color 0.1s ease-in 0.15s, top 0.15s ease 0.15s;
+}
+.header-mod .navigation-overlay .navigation-overlay-icon .content-separator .separator-icon:after {
+  background-color: #ebe2e5;
+  transition: background-color 0.1s ease-in 0.15s;
+}
+.header-mod .mobile-nav-menu {
+  visibility: collapse;
+  will-change: transform;
+  transform: translateX(100%);
+  padding: calc(15px);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  padding: 15px;
+  padding-top: 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  overflow: auto;
+  scrollbar-width: none;
+  border-left: thin solid #ebe2e5;
+  filter: drop-shadow(-1px 0px 1px #ebe2e5);
+  background-image: linear-gradient(90deg, #7a2a45, #4b0019 10% 90%, #25010c);
+}
+.header-mod .mobile-nav-menu .mobile-nav-menu-inner {
+  flex-direction: column;
+  display: flex;
+  flex: 1;
+  gap: 15px;
+  width: 130px;
+}
+.header-mod .mobile-nav-menu .mobile-nav-menu-inner .nav-item-mod {
+  border-bottom: medium solid rgba(235, 226, 229, 0.25);
+  transform: translatex(-30px);
+  opacity: 0;
+  border-radius: 2px;
+  user-select: none;
+  cursor: pointer;
+  margin: 5px 5px 0px 15px;
+  font-size: 1.15rem;
+  text-align: left;
+  padding-bottom: 10px;
+}
+.header-mod .mobile-nav-menu .mobile-nav-menu-inner .nav-item-mod:hover,
+.header-mod .mobile-nav-menu .mobile-nav-menu-inner .nav-item-mod.active {
+  border-bottom: medium solid #ebe2e5;
+  text-decoration: none;
+}
+.header-mod .mobile-nav-menu .mobile-nav-menu-inner .nav-item-mod:hover.active {
+  cursor: default;
+}
+.header-mod .mobile-menu-icon,
+.header-mod .fake-mobile-menu-icon {
+  user-select: none;
+  opacity: 1;
+  display: none;
+  height: 25px;
+  border-radius: 2px;
+  align-self: center;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: calc(-2px / 2);
+}
+.header-mod .mobile-menu-icon .mobile-menu-icon-line,
+.header-mod .fake-mobile-menu-icon .mobile-menu-icon-line {
+  background-color: #ebe2e5;
+  width: 25px;
+  display: block;
+  border-radius: 5px;
+  flex: 1;
+}
+.header-mod .mobile-menu-icon:hover,
+.header-mod .fake-mobile-menu-icon:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+.header-mod:hover .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .fake-mobile-menu-icon {
+  opacity: 0;
+}
+.header-mod:hover .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .fake-mobile-menu-icon:hover {
+  cursor: default;
+}
+.header-mod:hover .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod {
+  visibility: visible;
+  opacity: 1;
+}
+.header-mod:focus-within .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .fake-mobile-menu-icon {
+  opacity: 0;
+}
+.header-mod:focus-within .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner .nav-item-mod {
+  visibility: visible;
+  opacity: 1;
+}
+.header-mod.mobile-nav .navigation-overlay {
+  visibility: visible;
+  background-color: rgba(0, 0, 0, 0.95);
+}
+.header-mod.mobile-nav .navigation-overlay-icon.content-separator-wrap {
+  opacity: 1;
+  transition: opacity 0.15s ease-in 1s;
+}
+.header-mod.mobile-nav .navigation-overlay-icon.content-separator-wrap .content-separator {
+  background-color: #ebe2e5;
+  transition: background-color 0.2s ease-in 1.15s;
+}
+.header-mod.mobile-nav .navigation-overlay-icon.content-separator-wrap .content-separator .separator-icon {
+  background-color: #ebe2e5;
+  transition: background-color 0.2s ease-in 1.15s, top 0.15s ease 0.15s;
+}
+.header-mod.mobile-nav .navigation-overlay-icon.content-separator-wrap .content-separator .separator-icon:after {
+  background-color: #120006;
+  transition: background-color 0.2s ease-in 1.35s;
+}
+.header-mod.mobile-nav .navigation-overlay:hover .navigation-overlay-icon.content-separator-wrap .content-separator .separator-icon {
+  top: -18px;
+}
+.header-mod.mobile-nav .mobile-nav-menu {
+  transform: translateX(0%);
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(1) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.3s, opacity 0.2s linear 0.3s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(2) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.4s, opacity 0.2s linear 0.4s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(3) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.5s, opacity 0.2s linear 0.5s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(4) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.6s, opacity 0.2s linear 0.6s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(5) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.7s, opacity 0.2s linear 0.7s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(6) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.8s, opacity 0.2s linear 0.8s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(7) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 0.9s, opacity 0.2s linear 0.9s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(8) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 1s, opacity 0.2s linear 1s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(9) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 1.1s, opacity 0.2s linear 1.1s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod:nth-child(10) {
+  transition: border-bottom 0.15s ease-in, transform 0.2s ease 1.2s, opacity 0.2s linear 1.2s;
+}
+.header-mod.mobile-nav .mobile-nav-menu .nav-item-mod {
+  transform: translatex(0px);
+  opacity: 1;
+}
+.header-mod.mobile-nav .navigation-overlay {
+  transition: background-color 0.3s ease-in, visibility 0s linear 0s;
+}
+.header-mod.prepare-removal {
+  opacity: 0;
+  transition: opacity 0.5s linear 0.6s;
+}
+body.scroll-past-header-top .header-mod .header-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+body.scroll-past-header-top .header-mod .header-bottom .header-bottom-wrap .header-bottom-logo {
+  opacity: 1 !important;
+  transition: opacity 0.1s ease-in;
+}
+body.no-header-top .header-mod .header-top {
+  max-height: 0px !important;
+}
+@media screen and (max-width: 1024px) {
+  .header-mod .header-bottom .header-bottom-wrap .header-nav-menu .header-nav-menu-inner {
+    display: none;
+  }
+  .header-mod .mobile-menu-icon {
+    display: flex;
+  }
+  .header-mod .mobile-nav-menu {
+    transition: transform 0.3s ease-in, visibility 0s linear 0.3s, border-left 0.25s ease-in;
+  }
+  .header-mod.mobile-nav .mobile-nav-menu {
+    visibility: visible;
+    transition: transform 0.3s ease-in, visibility 0s linear 0s, border-left 0.25s ease-in;
+  }
+}
+/*
+*
+*	zindex
+*
+*/
+.header-mod {
+  z-index: 10;
+}
+.header-mod .header-top {
+  z-index: 12;
+}
+.header-mod .header-bottom {
+  z-index: 12;
+}
+.header-mod .navigation-overlay {
+  z-index: 10;
+}
+.header-mod .mobile-nav-menu {
+  z-index: 10;
+}

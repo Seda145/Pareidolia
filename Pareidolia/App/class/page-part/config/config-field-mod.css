@@ -1,0 +1,22 @@
+/* Color Branding */
+/* Media rules */
+.config-field-mod {
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  align-items: center;
+}
+.config-field-mod span {
+  user-select: none;
+  min-height: 30px;
+  flex: 1;
+}
+.config-field-mod span:hover {
+  cursor: help;
+}
+@media screen and (max-width: 500px) {
+  .config-field-mod {
+    flex-direction: column;
+    align-items: start;
+  }
+}

@@ -1,0 +1,30 @@
+/* Color Branding */
+/* Media rules */
+/* Z-Index (currently web only) */
+/* Z-Index (currently game only) */
+.page-injector-mod {
+  padding-top: 60px;
+  padding-bottom: 30px;
+  opacity: 0;
+  transition: none;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+}
+.page-injector-mod.page-injector-mod-fade-in {
+  opacity: 1;
+  transition: opacity 0.8s ease-in;
+}
+body.scroll-past-header-top:not(.no-header-top) .page-injector-mod {
+  padding-top: 120px;
+}
+body.injected-page-GamePageMod .page-injector-mod {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+}
+@media screen and (max-width: 1024px) {
+  .page-injector-mod {
+    min-height: 100vh;
+  }
+}

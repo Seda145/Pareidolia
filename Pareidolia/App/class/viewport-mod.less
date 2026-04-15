@@ -1,0 +1,19 @@
+@import 'var.less';
+
+
+
+.viewport-mod {
+    overflow: hidden;
+    scroll-behavior: unset;
+    position: relative;
+    margin: auto;
+    // border: medium solid rgba(255, 255, 255, 0.208);
+    // Prevent hardcoded size from going offscreen. This keeps cam centered on window with current code.
+    max-width: 100vw;
+    max-height: 100vh;
+    z-index: @viewport-z;
+    
+    .viewport-inner {
+        // border: medium solid red;
+    }
+}

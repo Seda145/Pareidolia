@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	</head>
+
+	<!-- Setting black body background here prevents white flicker on load. Also affects the scroll-bar color in firefox. -->
+	<body style="background-color:black;">
+		<div data-component="app"></div>
+
+		<!-- The .less > .css converter can't exclude the -var.less files from conversion. -var.css are junk files (not required). -->
+		<!-- TODO Bundle and minify for performance. The amount of js files (not size) loads slowly. -->
+
+
+		<!-- Mod (App) -->
+
+		<!-- Load default style early, to be overriden. -->
+		<link rel="stylesheet" href="./class/app-mod.css">
+
+		<!-- Enums (commonly used anywhere, so I put them in early loading files.) -->
+
+		<script src="./class/enum/e-game-loop.js"></script>
+
+		<script src="./class/enum/e-debug-category.js"></script>
+
+		<script src="./class/enum/e-a-star-heuristic-mode.js"></script>
+
+		<script src="./class/enum/e-level-biome.js"></script>
+
+		<script src="./class/enum/e-horizontal-direction-2d.js"></script>
+
+		<script src="./class/enum/e-pre-loader-file-type.js"></script>
+
+		<script src="./class/enum/e-faction.js"></script>
+		
+		<script src="./class/enum/e-faction-relation.js"></script>
+		
+		<script src="./class/enum/e-camera-track-mode.js"></script>
+
+		<script src="./class/enum/e-pawn-look-direction.js"></script>
+
+		<script src="./class/enum/e-viewport-render-type.js"></script>
+
+		<script src="./class/enum/e-visual-align.js"></script>
+		
+		<script src="./class/enum/e-trace-mode.js"></script>
+
+		<!-- Util (Independend) -->
+
+		<script src="./class/dev/util/test-data-utils.js"></script>
+
+		<script src="./class/util/app-utils.js"></script>
+
+		<script src="./class/util/path-utils.js"></script>
+
+		<script src="./class/util/math-utils.js"></script>
+
+		<script src="./class/util/download-utils.js"></script>
+
+		<script src="./class/util/config-field-utils.js"></script>
+
+		<script src="./class/util/ui-utils.js"></script>
+
+		<script src="./class/util/coord-key-utils.js"></script>
+		
+		<script src="./class/util/geometry-utils.js"></script>
+
+		<!-- Util (Other) -->
+
+		<script src="./class/util/flood-fill-utils.js"></script>
+		
+		<script src="./class/util/delaunay-utils.js"></script>
+		
+		<script src="./class/util/prim-search-utils.js"></script>
+		
+		<script src="./class/util/a-star-utils.js"></script>
+			
+		<script src="./class/util/level-grid-creation-utils.js"></script>
+
+		<script src="./class/util/level-map-creation-utils.js"></script>
+
+		<!-- Mod (Base) -->
+
+		<script src="./class/base/mod.js"></script>
+
+		<script src="./class/base/interval-mod.js"></script>
+		
+		<script src="./class/base/timeout-mod.js"></script>
+		
+		<script src="./class/base/animation-frame-mod.js"></script>
+		
+		<script src="./class/base/element-mod.js"></script>
+		
+		<script src="./class/base/dispatcher-mod.js"></script>
+		
+		<script src="./class/base/listener-mod.js"></script>
+
+		<script src="./class/base/registry-mod.js"></script>
+
+		<!-- Mod (Game Loop) -->
+
+		<script src="./class/game-loop-mod.js"></script>
+
+		<!-- Mod (Dev) -->
+		
+		<script src="./class/dev/canvas-mod.js"></script>
+		
+		<script src="./class/dev/grid-canvas-mod.js"></script>
+			
+		<!-- Mod (Dev - Debug - Watch) -->
+		
+		<script src="./class/dev/debug/watch/debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/canvas-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/grid-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/a-star-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/flood-fill-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/delaunay-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/prim-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/binary-space-partition-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/binary-space-partition-biome-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/rnd-around-binary-space-partition-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/level-visual-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/trace-debug-watch-mod.js"></script>
+		
+		<script src="./class/dev/debug/watch/stat-debug-watch-mod.js"></script>
+		
+		<!-- Mod (Dev - Debug) -->
+		
+		<script src="./class/dev/debug/debugger-mod.js"></script>
+
+		<!-- Mod (Data Port) -->
+		
+		<script src="./class/data-port/config-data-mod.js"></script>
+		
+		<script src="./class/data-port/reader-data-mod.js"></script>
+		
+		<script src="./class/data-port/userdata-porter-mod.js"></script>
+
+		<!-- Mod (Other) -->
+
+		<script src="./class/trace-map-mod.js"></script>
+
+		<script src="./class/pre-loader-mod.js"></script>
+
+		<script src="./class/binary-space-partition-mod.js"></script>
+
+		<script src="./class/input-receiver-mod.js"></script>
+
+		<script src="./class/input-router-mod.js"></script>
+
+		<script src="./class/transform-mod.js"></script>
+
+		<script src="./class/audio/audio-track-mod.js"></script>
+
+		<script src="./class/audio/audio-source-mod.js"></script>
+		
+		<script src="./class/audio/audio-controller-mod.js"></script>
+
+		<script src="./class/ai-mod.js"></script>
+
+		<script src="./class/possess-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/visual-mod.css">
+		<script src="./class/visual-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/cursor-mod.css">
+		<script src="./class/cursor-mod.js"></script>
+
+		<script src="./class/collision-mod.js"></script>
+
+		<script src="./class/camera-mod.js"></script>
+
+		<script src="./class/navigator-mod.js"></script>
+
+		<script src="./class/faction-mod.js"></script>
+
+		<script src="./class/time-mod.js"></script>
+
+		<!-- Mod (Pawns) -->
+
+		<script src="./class/pawn-mod.js"></script>
+
+		<!-- Mod (Viewport) -->
+
+		<link rel="stylesheet" href="./class/viewport-mod.css">
+		<script src="./class/viewport-mod.js"></script>
+
+		<!-- (Ferret Tale) - Page Part TODO!! -->
+		
+		<link rel="stylesheet" href="./class/page-part/story-text-block-mod.css"> 
+		<script src="./class/page-part/story-text-block-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page-part/story-reader-interaction-action-mod.css"> 
+		<script src="./class/page-part/story-reader-interaction-action-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page-part/story-reader-interaction-bar-mod.css"> 
+		<script src="./class/page-part/story-reader-interaction-bar-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page-part/story-reader-info-panel-info-mod.css"> 
+		<script src="./class/page-part/story-reader-info-panel-info-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page-part/story-reader-info-panel-mod.css"> 
+		<script src="./class/page-part/story-reader-info-panel-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page-part/story-panel-mod.css"> 
+		<script src="./class/page-part/story-panel-mod.js"></script>
+	
+		<!-- Mod (Page Part) -->
+
+		<script src="./class/page-part/body-mod.js"></script>
+
+		<!-- Mod (Page Part - Help Item) -->
+
+		<script src="./class/page-part/help-item/help-item-link-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/help-item/help-item-mod.css">
+		<script src="./class/page-part/help-item/help-item-mod.js"></script>
+
+		<!-- Mod (Page Part - Nav) -->
+
+		<script src="./class/page-part/nav/nav-item-mod.js"></script>
+		
+		<script src="./class/page-part/nav/nav-item-page-mod.js"></script>
+		
+		<!-- Mod (Page Part - Header) -->
+		
+		<link rel="stylesheet" href="./class/page-part/header/header-mod.css">
+		<script src="./class/page-part/header/header-mod.js"></script>
+		
+		<!-- Mod (Page Part - Footer) -->
+		
+		<link rel="stylesheet" href="./class/page-part/footer/footer-mod.css">
+		<script src="./class/page-part/footer/footer-mod.js"></script>
+
+		<!-- Mod (Page Part - Separator) -->
+		
+		<link rel="stylesheet" href="./class/page-part/separator/content-separator-mod.css">
+		<script src="./class/page-part/separator/content-separator-mod.js"></script>
+		
+		<!-- Mod (Page Part - Background) -->
+		
+		<link rel="stylesheet" href="./class/page-part/background/background-lighting-mod.css">
+		<script src="./class/page-part/background/background-lighting-mod.js"></script>
+
+		<!-- Mod (Page Part - Overlay) -->
+		
+		<link rel="stylesheet" href="./class/page-part/loading-overlay-mod.css">
+		<script src="./class/page-part/loading-overlay-mod.js"></script>
+		
+		<!-- Mod (Page Part - Config) -->
+		
+		<link rel="stylesheet" href="./class/page-part/config/fieldset-mod.css">
+		<script src="./class/page-part/config/fieldset-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-mod.css">
+		<script src="./class/page-part/config/config-field-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-number-mod.css">
+		<script src="./class/page-part/config/config-field-number-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-checkbox-mod.css">
+		<script src="./class/page-part/config/config-field-checkbox-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-range-mod.css">
+		<script src="./class/page-part/config/config-field-range-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-select-mod.css">
+		<script src="./class/page-part/config/config-field-select-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-text-mod.css">
+		<script src="./class/page-part/config/config-field-text-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-field-textarea-mod.css">
+		<script src="./class/page-part/config/config-field-textarea-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page-part/config/config-panel-mod.css">
+	
+		<!-- Mod (Dev - Editor) -->
+		
+		<script src="./class/dev/editor/grid-editor-mod.js"></script>
+
+		<!-- Mod (Level - Builder) -->
+
+		<script src="./class/level/builder/level-biome-builder-mod.js"></script>
+
+		<!-- Mod (Level) -->
+		
+		<link rel="stylesheet" href="./class/level/level-mod.css">
+		<script src="./class/level/level-mod.js"></script>
+		
+		<script src="./class/dev/level/dev-level-mod.js"></script>
+		
+		<script src="./class/dev/level/dev-level-2-mod.js"></script>
+		
+		<script src="./class/dev/level/test/test-level-mod.js"></script>
+
+		<!-- Mod (Page) -->
+		
+		<link rel="stylesheet" href="./class/page/game-page-mod.css">
+		<script src="./class/page/game-page-mod.js"></script>
+
+		<link rel="stylesheet" href="./class/page/help-page-mod.css">
+		<script src="./class/page/help-page-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page/config-page-mod.css">
+		<script src="./class/page/config-page-mod.js"></script>
+		
+		<link rel="stylesheet" href="./class/page/load-userdata-page-mod.css">
+		<script src="./class/page/load-userdata-page-mod.js"></script>
+
+		<!-- Mod (Page - Injector) -->
+
+		<link rel="stylesheet" href="./class/page/injector/page-injector-mod.css"> 
+		<script src="./class/page/injector/page-injector-mod.js"></script>
+
+		<!-- Mod (App) -->
+
+		<!-- Already early loaded the app CSS so it will be overridden. -->
+		<script src="./class/app-mod.js"></script>
+
+		<!-- Start app -->
+		<script>
+			let app = new AppMod();
+			app.create();
+		</script>
+	</body>
+</html>

@@ -1,0 +1,14 @@
+.game-cursor-mod * {
+  animation: game-cursor 1000ms infinite;
+}
+@keyframes game-cursor {
+  0% {
+    cursor: url(../image/game/cursor-game-f1.png), auto;
+  }
+  50% {
+    cursor: url(../image/game/cursor-game-f2.png), auto;
+  }
+  100% {
+    cursor: url(../image/game/cursor-game-f3.png), auto;
+  }
+}

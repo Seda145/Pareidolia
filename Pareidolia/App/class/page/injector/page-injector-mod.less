@@ -1,0 +1,54 @@
+@import '../../var.less';
+@import '../../page-part/header/header-mod-var.less';
+@import 'page-injector-mod-var.less';
+
+
+// I put this here for now to add some margin to the top of every page. 
+// Looks better and keeps the top content visible when the mobile nav menu or header scrolls down the page a bit.
+.page-injector-mod {
+    // Keep in sync with the padding-top when scroll-past-header-top, but without the header offset.
+    padding-top: @padding-column * 4;
+    padding-bottom: @padding-column * 2;
+    opacity: 0;
+    transition: none;
+    display: flex;
+    // Take full available height between header and footer.
+    flex: 1;
+    flex-direction: column;
+    // Guard against content pushing main horizontally beyond (usually extremely tiny) screens, which deforms space on navigation menu and header.
+    overflow: hidden;
+    // Sync with load-userdata-page.less > main. Made the center transparent there for animation purposes.
+    // EDIT: I disabled it for now because it is visible when I want to fade out the inner page. What did I use it for in Ferret Tale?
+    // background-image: linear-gradient(0deg, @color-3 0%, @color-black 15% 80%, @color-3);
+    // If not using margin, make sure content doesn't end up under header when scrolling to self.
+    // scroll-margin-top: @header-scroll-margin-top-offset;
+
+    &.page-injector-mod-fade-in {
+        opacity: 1;
+        transition: opacity @page-injector-transition-speed ease-in;
+    }
+}
+
+body.scroll-past-header-top:not(.no-header-top) {
+    .page-injector-mod {
+        // hardcoded height so that jumping on content can be avoided when css sets it to position fixed.
+        // Keep in sync with the original padding-top, but add the header offset.
+        padding-top: @header-bottom-height + (@padding-column * 4);
+    }
+}
+
+body.injected-page-GamePageMod {
+    .page-injector-mod {
+        // Don't want to take screen space away from the game's interface.
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+}
+
+@media screen and (max-width: @screen-width-mobile) {
+    .page-injector-mod {
+        // minimal height of 100vh so that scrolling past the header banner is always possible.
+        // This is required for the mobile navigation menu to pop up on the right position and for it to use the entire height properly (among with the bottom header.).
+        min-height: 100vh;
+    }
+}

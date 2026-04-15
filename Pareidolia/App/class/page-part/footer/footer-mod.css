@@ -1,0 +1,40 @@
+/* Color Branding */
+/* Media rules */
+/* Z-Index */
+.footer-mod {
+  background-color: #120006;
+  border-top: thin solid #4b0019;
+  z-index: 3;
+}
+.footer-mod .footer-wrap {
+  display: flex;
+  flex-direction: row;
+  padding: 7px 15px;
+}
+.footer-mod .footer-wrap .footer-notice {
+  display: flex;
+  font-size: 1rem;
+  margin: 0;
+  color: rgba(235, 226, 229, 0.7);
+}
+.footer-mod .footer-wrap .footer-notice:first-child {
+  flex: 1;
+}
+.footer-mod .footer-wrap.max-width-wrap {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.footer-mod.prepare-removal {
+  opacity: 0;
+  transition: opacity 0.5s linear 0.6s;
+}
+@media screen and (max-width: 500px) {
+  .footer-mod .footer-wrap {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
+body.injected-page-GamePageMod .footer-mod {
+  display: none;
+}

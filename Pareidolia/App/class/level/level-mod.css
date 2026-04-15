@@ -1,0 +1,20 @@
+/* Color Branding */
+/* Media rules */
+/* Z-Index (currently web only) */
+/* Z-Index (currently game only) */
+.level-mod {
+  display: flex;
+  flex: 1;
+}
+.level-mod .viewport-wrap {
+  contain: strict;
+  display: flex;
+  flex: 1;
+}
+.level-mod .story-wrap {
+  display: flex;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}

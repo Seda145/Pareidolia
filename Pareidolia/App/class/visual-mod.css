@@ -1,0 +1,6 @@
+.visual-mod {
+  background-size: contain;
+  background-position: center;
+  position: absolute;
+  contain: strict;
+}

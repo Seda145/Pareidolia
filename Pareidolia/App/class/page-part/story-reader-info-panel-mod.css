@@ -1,0 +1,10 @@
+/* Color Branding */
+/* Media rules */
+.story-reader-info-panel-mod {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  scrollbar-width: none;
+  gap: 45px;
+  padding-bottom: 75px;
+}

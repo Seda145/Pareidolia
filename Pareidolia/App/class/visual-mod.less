@@ -1,0 +1,9 @@
+.visual-mod {
+	background-size: contain;
+	background-position: center;
+	position: absolute;
+	// Optimized: Mark that this object will not alter inner / outer size, outer paint. Size must be set manually.
+	contain: strict;
+	// Optimized: will-change might improve performance but not if done on hundreds of elements. (grouping effect through parent div could do).
+	// will-change: translate, opacity, zIndex, rotate;
+}

@@ -1,0 +1,19 @@
+/* Color Branding */
+/* Media rules */
+.game-page-mod {
+  user-select: none;
+  display: flex;
+  flex: 1;
+  width: 100%;
+  max-width: 1920px;
+  max-height: 1080px;
+  margin: 0 auto;
+}
+body.injected-page-GamePageMod {
+  overflow: hidden !important;
+}
+@media screen and (max-width: 1024px) {
+  body.injected-page-GamePageMod .page-injector-mod {
+    min-height: auto !important;
+  }
+}
