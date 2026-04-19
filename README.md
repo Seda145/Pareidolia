@@ -1,4 +1,5 @@
-############ MEDIA: Banner_*******.png
+<img width="1000" height="300" alt="Banner_Pareidolia_Engine" src="https://github.com/user-attachments/assets/cdd8a92f-275a-4fb2-86ff-1ede43610449" />
+
 
 # Readme
 
@@ -111,31 +112,42 @@ To start the app, open "/App/app.htm" in your web browser. The app does not use 
 
 #### My "web" environment, running the front / help / pages for Pareidolia:
 
-############ MEDIA: Preview_Pareidolia_App_Load_Userdata.jpg
+<img width="1912" height="938" alt="Preview_Pareidolia_App_Load_Userdata" src="https://github.com/user-attachments/assets/cd225604-0e21-4214-8a82-9d5d2c1ed6c9" />
 
-############ MEDIA: Preview_Pareidolia_App_Help.jpg
 
-############ MEDIA: Preview_Pareidolia_App_Responsive.jpg
+<img width="1913" height="936" alt="Preview_Pareidolia_App_Help" src="https://github.com/user-attachments/assets/0b9940c8-a48f-411d-bec9-c38583b9ea08" />
+
+
+<img width="635" height="943" alt="Preview_Pareidolia_App_Responsive" src="https://github.com/user-attachments/assets/9cde07ed-b4b5-40af-a9af-a2fad812a4ff" />
+
 
 #### Game implementation environment:
 
-############ MEDIA: Preview_Pareidolia_App_Level.gif
+<img width="446" height="356" alt="Preview_Pareidolia_App_Level" src="https://github.com/user-attachments/assets/be270513-b1e3-4343-a4a8-d710fc238f05" />
+
 
 My Ferret Tale reader module code is working as well. (Yes, Pareidolia still needs some paint).
 
-############ MEDIA: Preview_Pareidolia_App_Ferret_Tale_Reader.gif
+<img width="760" height="760" alt="Preview_Pareidolia_App_Ferret_Tale_Reader" src="https://github.com/user-attachments/assets/d6d3485b-f2a9-4cb6-b752-50fe5d67062e" />
+
 
 #### Some Pareidolia debug watch modules:
 
-############ MEDIA: Preview_Pareidolia_App_Tracing.gif
+<img width="623" height="580" alt="Preview_Pareidolia_App_Tracing" src="https://github.com/user-attachments/assets/f8bc9da0-fb03-4e9a-8bf2-791357791e9f" />
 
-############ MEDIA: Preview_Pareidolia_App_Level_GenV4.gif
 
-############ MEDIA: Preview_Pareidolia_App_Level_Biome_Test.jpg
+<img width="980" height="889" alt="Preview_Pareidolia_App_Level_GenV4" src="https://github.com/user-attachments/assets/495478dc-7fee-4bf8-b548-6ab00ea5b80e" />
 
-############ MEDIA: Preview_Pareidolia_App_Level_DelaunayPrim.gif
 
-############ MEDIA: Preview_Pareidolia_App_AStar.jpg
+<img width="939" height="903" alt="Preview_Pareidolia_App_Level_Biome_Test" src="https://github.com/user-attachments/assets/6dc56520-2dc6-4938-bb9a-3317b9b4c681" />
 
-############ MEDIA: Preview_Pareidolia_App_FloodFill.jpg
+
+<img width="980" height="889" alt="Preview_Pareidolia_App_Level_DelaunayPrim" src="https://github.com/user-attachments/assets/8dc4c959-ac74-4664-af54-62be1c72b592" />
+
+
+<img width="455" height="422" alt="Preview_Pareidolia_App_AStar" src="https://github.com/user-attachments/assets/42667249-1a07-4edb-b4de-3e7dd06dc70f" />
+
+
+<img width="454" height="429" alt="Preview_Pareidolia_App_FloodFill" src="https://github.com/user-attachments/assets/4f721376-a8f5-4fff-9f93-9607ea945ed1" />
+
 
